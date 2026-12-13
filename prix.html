@@ -16,10 +16,11 @@ n.push=n;n.loaded=!0;n.version='2.0';n.queue=[]}(window);
    la cliente voit la page tout de suite ; les événements attendent dans la file. */
 window.addEventListener('load',function(){var t=document.createElement('script');
 t.async=true;t.src='https://connect.facebook.net/en_US/fbevents.js';document.head.appendChild(t);});
-fbq('init', '1472869337291314');
-fbq('track', 'PageView');
+fbq('init', '1472869337291314');   // ancien pixel BK Pochette
+fbq('init', '894890703153508');    // nouveau pixel (ajouté le 13/12/2026)
+fbq('track', 'PageView');          // chaque événement part vers les 2 pixels
 </script>
-<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1472869337291314&ev=PageView&noscript=1" alt=""></noscript>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1472869337291314&ev=PageView&noscript=1" alt=""><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=894890703153508&ev=PageView&noscript=1" alt=""></noscript>
 <style>
 :root{--p:#2563eb;--wa:#25D366;--bg:#f8fafc;--t:#0f172a;--s:#64748b;--b:#e2e8f0}
 *{box-sizing:border-box;margin:0;padding:0}
